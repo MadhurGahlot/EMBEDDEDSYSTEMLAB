@@ -1,0 +1,30 @@
+# Keil uVision build & IDE files
+Objects/
+Listings/
+*.obj
+*.lst
+*.m51
+*.lnp
+*.hex
+*.bin
+*.build_log.htm
+*.__i
+*.uvopt
+*.uvgui.*
+*.plg
+*.orc
+
+# Proteus backup & local workspace files
+*.pdsbak
+Backup Of *
+*.workspace
+Last Loaded *
+
+# Local scratch archive (kept locally, not pushed)
+_local_archive/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
